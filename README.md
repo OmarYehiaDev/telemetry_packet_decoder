@@ -2,6 +2,8 @@
 
 This project aims to demonstrate the process of receiving packets from a satellite in orbit and decode the packet into human readable data.
 
+![Image made by Nano Banana Pro to demonstrate the UI of the decoder but in much prettier way.](ai_cover.png)
+
 ## Getting Started
 
 A few resources to get you started if you don't know what's all of this about:
