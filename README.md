@@ -6,7 +6,7 @@ This project aims to demonstrate the process of receiving packets from a satelli
 
 A few resources to get you started if you don't know what's all of this about:
 
-- [Video: What's CCSDS by NASA](https://youtu.be/xnMTNcRBDvU?si=aAn_0X6nXKuVTpIQ)
+- [Video: What's CCSDS](https://youtu.be/xnMTNcRBDvU?si=aAn_0X6nXKuVTpIQ) made by NASA
 - [Space Packet Protocol: CCSDS 133.0-B-2 (Blue Book)](https://ccsds.org/Pubs/133x0b2e2.pdf)
 
 And for help getting started with Flutter development, view the
@@ -29,3 +29,8 @@ python telemetry_server.py
 flutter run -d chrome
 ```
 
+## Wanna reach out?
+
+- You can send me a message on my [email](mailto:omary3hiad3v@gmail.com).
+  
+- If you wanna something more flexible you can find me on [LinkedIn](https://www.linkedin.com/in/OmarYehiaDev) or [X (formerly Twitter)](https://www.x.com/OmarYehiaDev).
